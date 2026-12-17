@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "threatmon": {
+      "url": "https://mcp.threatmonit.io/mcp"
+    }
+  }
+}

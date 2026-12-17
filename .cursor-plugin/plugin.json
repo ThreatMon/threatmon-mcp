@@ -1,0 +1,15 @@
+{
+  "name": "threatmon",
+  "displayName": "ThreatMon",
+  "description": "Ask about your ThreatMon alarms, attack surface, dark web exposure, brand abuse and threat intelligence. Read-only, limited to your own company.",
+  "version": "1.0.0",
+  "author": {
+    "name": "ThreatMon",
+    "url": "https://threatmon.io"
+  },
+  "homepage": "https://github.com/ThreatMon/threatmon-mcp",
+  "repository": "https://github.com/ThreatMon/threatmon-mcp",
+  "license": "MIT",
+  "logo": "assets/threatmon-icon.svg",
+  "keywords": ["security", "threat-intelligence", "attack-surface", "dark-web", "cti", "mcp"]
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.threatmonit/threatmon",
+  "title": "ThreatMon",
+  "description": "Read-only access to your ThreatMon alarms, attack surface, dark web and threat intelligence.",
+  "repository": {
+    "url": "https://github.com/ThreatMon/threatmon-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.threatmonit.io/mcp"
+    }
+  ]
+}

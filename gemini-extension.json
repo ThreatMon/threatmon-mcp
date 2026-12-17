@@ -1,0 +1,10 @@
+{
+  "name": "threatmon",
+  "version": "1.0.0",
+  "description": "Ask about your ThreatMon alarms, attack surface, dark web exposure, brand abuse and threat intelligence. Read-only.",
+  "mcpServers": {
+    "threatmon": {
+      "httpUrl": "https://mcp.threatmonit.io/mcp"
+    }
+  }
+}
